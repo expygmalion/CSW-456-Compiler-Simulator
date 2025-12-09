@@ -1,5 +1,7 @@
 # Compiler Construction Educational Demo
 
+![Project Demo](gitAssets/Example.png)
+
 A single-page interactive web application designed to visualize and explain key concepts of compiler design, with a specific focus on Semantic Analysis and Optimization. This project bridges the gap between the theoretical "Dragon Book" principles and practical compiler implementation.
 
 ## Features
